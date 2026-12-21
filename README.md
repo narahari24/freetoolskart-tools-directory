@@ -1,2 +1,7 @@
-# freetoolskart-tools-directory
-Curated directory and documentation for 175+ free, privacy-first browser utilities, India GST &amp; finance calculators, PDF/image tools, and WhatsApp/Telegram helpers.
+# Free Tools Kart Directory
+
+Official directory and reference for 175+ free, privacy-first browser utilities at [Free Tools Kart](https://freetoolskart.com/).
+
+- Website: https://freetoolskart.com/
+- All Tools: https://freetoolskart.com/tools
+- Sitemap: https://freetoolskart.com/sitemap.xml
